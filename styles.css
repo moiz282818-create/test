@@ -1,0 +1,354 @@
+#h{
+    background-color: rgb(117, 194, 245);
+}
+#he{
+    background-color: rgb(52, 160, 189);
+}
+#Li{
+    background-color: rgb(11, 128, 191);
+}
+#Be{
+    background-color: rgb(214, 255, 127);
+}
+#B{
+    background-color: rgb(189, 192, 18);
+}
+#C{
+    background-color: rgb(147, 165, 202);
+}
+#N{
+    background-color: rgb(148, 148, 204);
+}
+#O{
+    background-color: rgb(136, 136, 203);
+}
+#F{
+    background-color: rgb(151, 232, 93);
+}
+#Ne{
+    background-color: rgb(139, 91, 126);
+}
+#{
+    background-color: rgb(203, 83, 230);
+}
+#K{
+    background-color: rgb(36, 192, 85);
+}
+#Mg{
+    background-color: rgb(157, 114, 38);
+}
+#Al{
+    background-color: rgb(120, 162, 13);
+}
+#Si{
+    background-color: rgb(86, 127, 37);
+}
+#p{
+    background-color: rgb(54, 130, 83);
+}
+#S{
+    background-color: rgb(136, 115, 68);
+}
+#Ar{
+    background-color: rgba(47, 33, 105, 0.649);
+}
+#Cr{
+    background-color: rgba(0, 0, 255, 0.552);
+}
+#Mn{
+    background-color: rgba(62, 164, 7, 0.685);
+}
+#Fe{
+    background-color: rgba(0, 255, 247, 0.675);
+}
+#K{
+    background-color: rgba(34, 154, 156, 0.819);
+}
+#Co{
+    background-color: rgba(0, 0, 255, 0.541);
+}
+#Ni{
+    background-color: rgba(0, 145, 255, 0.471);
+}
+#cu{
+    background-color: rgba(0, 255, 60, 0.752);
+}
+#Zn{
+    background-color: rgba(82, 156, 18, 0.693);
+}
+#Ga{
+    background-color: rgba(144, 172, 30, 0.667);
+}
+#Cl{
+    background-color: rgba(4, 255, 0, 0.586);
+}
+#Rb{
+    background-color: rgba(0, 255, 145, 0.571);
+}
+#Ca{
+    background-color: rgba(0, 255, 42, 0.721);
+}
+#Sc{
+    background-color: rgba(0, 195, 255, 0.601);
+}
+#Ti{
+    background-color: rgba(174, 255, 0, 0.784);
+}
+#V{
+    background-color: aquamarine;
+}
+#Sr{
+    background-color: brown;
+}
+#Y{
+    background-color: blue;
+}
+#Zr{
+    background-color: blue;
+}
+#Nb{
+    background-color: blue;
+}
+#MO{
+    background-color: blue;
+}
+#Tc{
+    background-color: blue;
+}
+#Ru{
+    background-color: blue;
+}
+#Rh{
+    background-color: blue;
+}
+#Pd{
+    background-color: blue;
+}
+#Ag{
+    background-color: blue;
+}
+#Cd{
+    background-color: blueviolet;
+}
+#Ge{
+    background-color: brown;
+}
+#As{
+    background-color: blanchedalmond;
+}
+#Se{
+    background-color: brown;
+}
+#Br{
+    background-color: blue;
+}
+#Kr{
+    background-color: beige;
+}
+#Ti{
+    background-color: bisque;
+}
+#In{
+    background-color: bisque;
+}
+#Sn{
+    background-color: brown;
+}
+#Sb{
+    background-color: rgb(118, 11, 11);
+}
+#Te{
+    background-color: blueviolet;
+}
+#Cs{
+    background-color: aqua;
+}
+#La{
+    background-color: blueviolet;
+}
+#Hf{
+    background-color: blue;
+}
+#I{
+    background-color: blanchedalmond;
+}
+#X{
+    background-color: brown;
+}
+#Ce{
+    background-color: blue;
+}
+#P{
+    background-color: blanchedalmond;
+}
+#Cf{
+    background-color: brown;
+}
+#No{
+    background-color: bisque;
+}
+#Md{
+    background-color: blueviolet;
+}
+#Lr{
+    background-color: aquamarine;
+}
+#Fm{
+    background-color: aqua;
+}
+#Er{
+    background-color: blue;
+}
+#At{
+    background-color: antiquewhite;
+}
+#Rn{
+    background-color: blueviolet;
+}
+#Og{
+    background-color: beige;
+}
+#Es{
+    background-color: aqua;
+}
+#Lu{
+    background-color: aquamarine;
+}
+#Yb{
+    background-color: bisque;
+}
+#Tm{
+    background-color: blueviolet;
+}
+#Bi{
+    background-color: azure;
+}
+#Mc{
+     background-color: blueviolet;
+}
+#Ho{
+    background-color: blueviolet;
+}
+#Dy{
+    background-color: blueviolet;
+}
+#Fl{
+    background-color: aquamarine;
+}
+#Hg{
+    background-color: rgb(22, 155, 155);
+}
+#Cn{
+    background-color: blanchedalmond;
+}
+#Nh{
+    background-color: blue;
+}
+#Ts{
+    background-color: aqua;
+}
+#Lv{
+    background-color: blueviolet;
+}
+#Tl{
+    background-color: blue;
+}
+#Pb{
+    background-color: blanchedalmond;
+}
+#Po{
+    background-color: blueviolet;
+}
+#Fr{
+    background-color: blueviolet;
+}
+#Ra{
+    background-color: blueviolet;
+}
+#Ac{
+    background-color: blueviolet;
+}
+#Rf{
+    background-color: blueviolet;
+}
+#Th{
+    background-color: brown;
+}
+#Ta{
+    background-color: blueviolet;
+}
+#W{
+    background-color: blueviolet;
+}
+#Re{
+    background-color: blue;
+}
+#Ir{
+    background-color: rgb(95, 53, 134);
+}
+#Pt{
+    background-color: blue;
+}
+#Au{
+    background-color: blueviolet;
+}
+#Db{
+    background-color: blue;
+}
+#Sg{
+    background-color: bisque;
+}
+#Bh{
+    background-color: blanchedalmond;
+}
+#Hs{
+    background-color: blueviolet;
+}
+#Nd{	
+    background-color: blue;
+}
+#Rg{
+    background-color: blueviolet;
+}
+#Pr{
+    background-color: blueviolet;
+}
+#Pm{
+    background-color: blueviolet;
+}
+#Sm{
+    background-color: blue;
+}
+#Eu{
+    background-color: blueviolet;
+}
+#Gd{
+    background-color: blueviolet;
+}
+#Tb{
+    background-color: blueviolet;
+}
+#Pa{
+    background-color: blueviolet;
+}
+#U{
+    background-color: blueviolet;
+}
+#Np{
+    background-color: brown;
+}
+#Pu{
+    background-color: blueviolet;
+}
+#Am{
+    background-color: blue;
+}
+#Cm{
+    background-color: blue;
+}
+#Bk{
+    background-color: bisque;
+}
+#Lr{
+    background-color: blueviolet;
+}
